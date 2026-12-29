@@ -1,0 +1,6 @@
+{
+  "name": "MotoLink",
+  "description": "Dashboard motor bergaya Android Auto dengan peta navigasi langsung, koneksi headset Bluetooth, angkat telepon otomatis, pintasan musik YouTube layar mati, dan room obrolan suara antar pengendara.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
